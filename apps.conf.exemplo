@@ -1,0 +1,10 @@
+# Copie pra ~/.config/vibra/apps.conf — o vibra recarrega sozinho quando o arquivo muda.
+# Formato: bundle id = padrão   (toque, duplo, triplo, zumbido, pulsar, batida, alerta, ou "nada" pra ignorar)
+# Os bundle ids aparecem no log do "vibra escutar" a cada notificação.
+
+*                        = triplo
+net.whatsapp.WhatsApp    = triplo
+com.apple.MobileSMS      = triplo
+com.anthropic.claudefordesktop = pulsar
+com.apple.mail           = toque
+com.apple.ScriptEditor2  = duplo
