@@ -70,8 +70,8 @@ Não tem rede, conta nem telemetria. As configurações ficam num arquivo JSON n
 ## Instalação
 
 ```bash
-git clone https://github.com/AMRL-JV/vibra.git
-cd vibra
+git clone https://github.com/AMRL-JV/VibraCalling.git
+cd VibraCalling
 ./instalar-app.sh
 ```
 
