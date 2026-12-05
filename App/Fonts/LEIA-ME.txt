@@ -1,0 +1,3 @@
+Space Grotesk e Inter não estão sob a licença MIT do projeto.
+Elas são distribuídas sob a SIL Open Font License 1.1 (veja OFL-SpaceGrotesk.txt e OFL-Inter.txt).
+Origem: repositório oficial do Google Fonts (github.com/google/fonts, pastas ofl/spacegrotesk e ofl/inter).
